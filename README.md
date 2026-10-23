@@ -1,3 +1,8 @@
+   ![Flutter](https://img.shields.io/badge/Flutter-3.0-blue) ![Dart](https://img.shields.io/badge/Dart-3.0-blue) ![Stars](https://img.shields.io/github/stars/Bharat9011/flutter-tutorial)
+   
+   > Keywords: flutter tutorial for beginners, dart tutorial, flutter interview questions, flutter mcq
+
+
 # 📱 Flutter Tut — Flutter MCQ & Technical Interview Prep
 
 <p align="center">
