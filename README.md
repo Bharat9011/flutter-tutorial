@@ -1,37 +1,36 @@
-   ![Flutter](https://img.shields.io/badge/Flutter-3.0-blue) ![Dart](https://img.shields.io/badge/Dart-3.0-blue) ![Stars](https://img.shields.io/github/stars/Bharat9011/flutter-tutorial)
-   
-   > Keywords: flutter tutorial for beginners, dart tutorial, flutter interview questions, flutter mcq
+![Flutter](https://img.shields.io/badge/Flutter-3.x-blue) ![Dart](https://img.shields.io/badge/Dart-%5E3.13.7-blue) ![Material%203](https://img.shields.io/badge/Material%203-FlexColorScheme-orange) ![Stars](https://img.shields.io/github/stars/Bharat9011/flutter-tutorial)
 
+> Keywords: flutter tutorial for beginners, dart tutorial, flutter interview questions, flutter mcq, flutter coding practice
 
-# 📱 Flutter Tut — Flutter MCQ & Technical Interview Prep
+# 📱 Flutter & Dart Tutorial App
 
 <p align="center">
-  <img src="images/app_icon.png" alt="Flutter Tut Logo" width="120" height="120" style="border-radius: 24px; box-shadow: 0 8px 24px rgba(0,0,0,0.15);" />
+  <img src="images/app_icon.png" alt="Flutter & Dart Tutorial App Icon" width="120" height="120" />
 </p>
 
 <p align="center">
-  <strong>An interactive, Flutter & Dart mastery platform featuring smart MCQ exams, technical interview banks, code challenges, text-to-speech audio lessons, and dynamic light/dark theming.</strong>
+  <strong>An offline-ready Flutter &amp; Dart learning hub featuring structured Markdown lessons, UI practicals, version guides, sub-topic MCQs, hands-on coding practices, and interview Q&amp;A prep.</strong>
 </p>
 
 ---
 
 ## ⚡ One-Line Tagline
 
-> **Your all-in-one pocket companion to learn, listen, practice, test, and master Flutter & Dart from fundamentals to senior technical interviews.**
+> **Your pocket companion to learn, practice, and prepare for Flutter & Dart interviews — all organized topic-by-topic with offline tutorial content.**
 
 ---
 
-## 📸 Screenshots & Demo Preview
+## 📸 Screenshots & App Walkthrough
 
 <div align="center">
 
-| 📱 Home & Topics | 🌙 Dark Theme Switcher | 📖 Lesson & TTS Player |
+| 🏠 Learning Hub (`home_screen.png`) | 📚 Topics Browser (`topics.png`) | 📑 Subtopics Sheet (`subtopics.png`) |
 |:---:|:---:|:---:|
-| <img src="images/home_screen.png" width="230" alt="Home Screen" /> | <img src="images/theme_switcher.png" width="230" alt="Theme Switcher" /> | <img src="images/tts_player.png" width="230" alt="Lesson View & TTS Player" /> |
+| <img src="images/home_screen.png" width="230" alt="Home Screen - Flutter and Dart Learning Hub" /> | <img src="images/topics.png" width="230" alt="Topics List Screen" /> | <img src="images/subtopics.png" width="230" alt="Subtopics Bottom Sheet" /> |
 
-| ⏱️ Timed Quiz Runner | 💼 Interview Q&A Bank | 📊 Attempt History |
+| 🎯 Study Mode Picker (`mutichose.png`) | ❓ MCQ Test (`mcq.png`) | 💻 Program Practice (`practices.png`) |
 |:---:|:---:|:---:|
-| <img src="images/timerdquiz.jpg" width="230" alt="Quiz Gameplay" /> | <img src="images/interview.jpg" width="230" alt="Interview Bank" /> | <img src="images/history_screen.jpg" width="230" alt="Attempt History" /> |
+| <img src="images/mutichose.png" width="230" alt="Study Mode Picker" /> | <img src="images/mcq.png" width="230" alt="MCQ Test Screen" /> | <img src="images/practices.png" width="230" alt="Program Practice Screen" /> |
 
 </div>
 
@@ -39,54 +38,46 @@
 
 ## 💡 What is this App?
 
-**Flutter Tut** is a complete, modern mobile learning ecosystem purpose-built for Flutter engineers, Dart enthusiasts, and software candidates preparing for job interviews.
+**Flutter & Dart Tutorial App** is a mobile learning hub built with Flutter, Material 3, Riverpod, GoRouter, and Firebase. After downloading the tutorial content archive on first launch, all lessons, MCQs, coding tasks, and interview Q&As work offline directly from device storage.
 
-Instead of passively reading tutorials or clicking through dry documentation, **Flutter Tut** integrates:
-1. **Interactive MCQs** with live scores, penalties, and comprehensive explanations.
-2. **Technical Interview Questions** with in-depth explanations covering design patterns, state management, and engine internals.
-3. **Structured Syllabus Reader** rendering detailed Markdown lessons for every Flutter and Dart topic.
-4. **Text-To-Speech (TTS) Voice Reader** that cleans markdown and reads lessons aloud with selectable playback speeds (0.8x, 1.0x, 1.2x).
-5. **Hands-On Code Completion** drills allowing users to edit and complete real code snippets.
-6. **Adaptive Theming** with pure white light mode, rich OLED-friendly dark mode, and system synchronization.
+Every subtopic gives you **four integrated study modes** (`mutichose.png`):
+1. **MCQ Test** (`mcq.png`) — Interactive 4-option multiple-choice questions with progress tracking, instant answer feedback, explanations, and per-option reasoning.
+2. **Program Practice** (`practices.png`) — Hands-on coding challenges featuring a problem statement, requirements checklist, editable starter code, hints, and a suggested solution viewer.
+3. **Interview Questions** — Leveled interview Q&As (`BEGINNER`, `INTERMEDIATE`, `SENIOR`) with revealable short answers, deep-dive breakdowns, and follow-up questions.
+4. **Tutorial** — Clean Markdown lesson reader covering concepts, architecture, code examples, and best practices.
 
 ---
 
-## 🚀 Why this App? / Key Benefits
+## 🚀 Key Benefits
 
-| Traditional Learning | 🚀 With Flutter Tut |
+| Traditional Learning | With Flutter & Dart Tutorial App |
 |---|---|
-| 😴 Passive reading with low knowledge retention | 🧠 **Active Recall**: Timed tests, penalties, and instant explanations reinforce neural memory. |
-| 🖥️ Hard to study while commuting or busy | 🎧 **Hands-Free Audio**: Listen to markdown lessons aloud using the built-in TTS voice reader. |
-| 📑 Scattered interview questions across blogs | 💼 **Curated Interview Bank**: Senior-level architectural and conceptual questions in one place. |
-| 👁️ Eye fatigue in low-light environments | 🌙 **Theme Versatility**: High-contrast, meticulously designed Dark, Light, and System themes. |
-| 🔔 Forgetting to revise regularly | ⏰ **Daily Habit Engine**: Automated scheduled push reminders keep your learning streak alive. |
+| 😴 Scattered blogs & docs across tabs | 📚 **4 Core Tracks**: Structured **Flutter**, **Dart**, **UI Practicals**, and **Versions** modules in one place. |
+| ❓ Reading without checking understanding | ✅ **Sub-Topic MCQs**: Instant answer validation and clear explanations for right and wrong choices. |
+| 🧑‍💻 Passive theory without coding | 💻 **Program Practices**: Fix buggy or starter code against a requirements checklist with hints & solutions. |
+| 💼 Unprepared for technical interviews | 💬 **Interview Q&A Bank**: Revealable answers, deep-dive points, and follow-up questions per subtopic. |
+| 📶 Dependent on constant internet | 📦 **Offline Content Bundle**: Downloaded and extracted locally with one-tap updates in Settings. |
 
 ---
 
 ## 🎯 Main Features
 
-### 1. 🎮 Diverse Quiz & Examination Modes
-- **Regular Mode**: Relaxed, untimed quiz designed for stress-free conceptual learning.
-- **Timer Quiz**: 60-second challenge with negative marking to simulate real exam pressure.
-- **Rapid Fire**: 30-second reflex drill with auto-advancing questions.
-- **Daily Challenge**: 10 mandatory questions updated daily to build lasting consistency.
-- **Practice Exam**: Code completion and fill-in-the-blank programming challenges.
+### 1. 📚 Core Learning Tracks
+- **Flutter** — Widgets, layouts, navigation, state management (Basics, Riverpod, BLoC), async UI, animations, networking, local storage, Firebase, testing, performance, and release.
+- **Dart** — Syntax, variables, types, collections, null safety, OOP, generics, async/streams, isolates, debugging, and unit testing.
+- **UI Practicals** — Real-world layout, form, and navigation exercises.
+- **Versions** — Platform, Dart, and Flutter version guides.
 
-### 2. 🎧 Text-To-Speech (TTS) Audio Lesson Player
-- Integrated directly into the full-screen markdown reader.
-- Custom regex speech sanitization engine strips markdown hashes, asterisks, backticks, and raw URL syntax for natural human narration.
-- Play, pause, resume, and variable speech rate switching (`0.8x`, `1.0x`, `1.2x`).
-- Background safe playback with clean state lifecycle cleanup on dispose.
+### 2. 🧪 Practice & Prep Modes
+- **MCQ Test**: Track question progress (`Question X of N`), select options `A`–`D`, and review score & explanations.
+- **Program Practices**: Inspect the problem brief, follow the requirements checklist, edit starter code in-app, and toggle **Hint** or **Suggested Solution** sheets.
+- **Interview Questions**: Practice active recall by hiding/revealing answers, deep-dive notes, and follow-up Q&As.
 
-### 3. 🌓 Dynamic Tri-Theme System
-- **Light Theme**: Crisp, clean white surfaces with navy ink typography and teal accents.
-- **Dark Theme**: Deep slate/OLED dark backgrounds (`#0F172A`), rich surface cards (`#1E293B`), and high-contrast text.
-- **System Theme**: Automatically mirrors your device's global display preferences.
-- Instant modal switcher accessible from the AppBar or lesson headers with persistent storage via `SharedPreferences`.
+### 3. 🎨 Material 3 Theming & Settings
+- **Theme Mode**: Switch between `System`, `Light`, and `Dark` modes.
+- **Color Palettes**: Powered by `flex_color_scheme` with 5 selectable color schemes (*Vesuvius Burn*, *Deep Orange*, *Blue*, *Teal*, *Purple*) saved locally via `SharedPreferences`.
+- **Content & App Updates**: Trigger **Check new content** to update the offline tutorial bundle or **Check app update** from Settings.
 
-### 4. 💼 Technical Interview Question Bank
-- Comprehensive categorized question catalog covering:
-  - **Flutter Core**: Widgets, BuildContext, InheritedWidget, Keys, Element Tree, RenderObjects.
-  - **State Management**: Bloc, Provider, Riverpod, ValueNotifier, setState trade-offs.
-  - **Dart Runtime**: Event loop, Microtasks, Streams, Isolates, Memory allocation, GC.
-  - **Performance & Lifecycle**: Const constructors, RepaintBoundary, DevTools profiling.
+### 4. 🔐 Accounts & Authentication
+- Firebase Authentication with **Email/Password** sign-up & login and **Google Sign-In**.
+- Profile management (view/edit profile) and complete account deletion stored with Cloud Firestore.
